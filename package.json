@@ -3,14 +3,14 @@
   "version": "0.0.0",
   "description": "Logic Parser",
   "author": "Denis Weiß (ZidArgs)",
-  "license": "MIT",
-  "homepage": "https://github.com/GameStateTracker/Track-OOT_OOTRLogicParser",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/GameStateTracker/TrackOOT_OOTRLogicParser",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/GameStateTracker/Track-OOT_OOTRLogicParser.git"
+    "url": "git+ssh://git@github.com/GameStateTracker/TrackOOT_OOTRLogicParser.git"
   },
   "bugs": {
-    "url": "https://github.com/GameStateTracker/Track-OOT_OOTRLogicParser/issues"
+    "url": "https://github.com/GameStateTracker/TrackOOT_OOTRLogicParser/issues"
   },
   "type": "module",
   "dependencies": {
