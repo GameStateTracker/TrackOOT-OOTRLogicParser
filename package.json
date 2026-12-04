@@ -15,7 +15,7 @@
   "type": "module",
   "dependencies": {
     "@emcjs/core": "https://github.com/ZidArgs/emcJS-Core.git/#1.4.3",
-    "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.0"
+    "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.1"
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",
