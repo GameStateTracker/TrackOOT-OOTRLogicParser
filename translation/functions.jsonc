@@ -344,7 +344,56 @@
             ]
         }
     },
+    "function[_oot_has_hearts]": {
+        "params": [
+            "required_hearts"
+        ],
+        "logic": {
+            "type": "gte",
+            "content": [
+                {
+                    "type": "value",
+                    "ref": "calculated[hearts_total]"
+                },
+                {
+                    "type": "paramvalue",
+                    "ref": "required_hearts"
+                }
+            ]
+        }
+    },
     "function[has_stones]": {
+        "params": [
+            "count"
+        ],
+        "logic": {
+            "type": "gte",
+            "content": [
+                {
+                    "type": "add",
+                    "content": [
+                        {
+                            "type": "value",
+                            "ref": "item[stone_forest]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[stone_fire]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[stone_water]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paramvalue",
+                    "ref": "count"
+                }
+            ]
+        }
+    },
+    "function[_oot_has_stones]": {
         "params": [
             "count"
         ],
@@ -418,7 +467,105 @@
             ]
         }
     },
+    "function[_oot_has_medallions]": {
+        "params": [
+            "count"
+        ],
+        "logic": {
+            "type": "gte",
+            "content": [
+                {
+                    "type": "add",
+                    "content": [
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_forest]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_fire]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_water]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_spirit]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_shadow]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_light]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paramvalue",
+                    "ref": "count"
+                }
+            ]
+        }
+    },
     "function[has_dungeon_rewards]": {
+        "params": [
+            "count"
+        ],
+        "logic": {
+            "type": "gte",
+            "content": [
+                {
+                    "type": "add",
+                    "content": [
+                        {
+                            "type": "value",
+                            "ref": "item[stone_forest]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[stone_fire]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[stone_water]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_forest]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_fire]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_water]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_spirit]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_shadow]"
+                        },
+                        {
+                            "type": "value",
+                            "ref": "item[medallion_light]"
+                        }
+                    ]
+                },
+                {
+                    "type": "paramvalue",
+                    "ref": "count"
+                }
+            ]
+        }
+    },
+    "function[_oot_has_dungeon_rewards]": {
         "params": [
             "count"
         ],

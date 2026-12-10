@@ -740,15 +740,15 @@
     },
     "bridge_stones": {
         "type": "value",
-        "ref": "option[stone_count_ganon_bosskey]"
+        "ref": "option[stone_count_bridge]"
     },
     "bridge_medallions": {
         "type": "value",
-        "ref": "option[medallion_count_ganon_bosskey]"
+        "ref": "option[medallion_count_bridge]"
     },
     "bridge_rewards": {
         "type": "value",
-        "ref": "option[dungeon_count_ganon_bosskey]"
+        "ref": "option[dungeon_count_bridge]"
     },
     "lacs_hearts": {
         "type": "value",
@@ -780,15 +780,15 @@
     },
     "ganon_bosskey_stones": {
         "type": "value",
-        "ref": "option[stone_count_bridge]"
+        "ref": "option[stone_count_ganon_bosskey]"
     },
     "ganon_bosskey_medallions": {
         "type": "value",
-        "ref": "option[medallion_count_bridge]"
+        "ref": "option[medallion_count_ganon_bosskey]"
     },
     "ganon_bosskey_rewards": {
         "type": "value",
-        "ref": "option[dungeon_count_bridge]"
+        "ref": "option[dungeon_count_ganon_bosskey]"
     },
     "Blue_Fire": {
         "type": "mixin",
