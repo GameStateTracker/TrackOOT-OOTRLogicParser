@@ -586,36 +586,56 @@
     "Forest Temple Before Boss": {
         "Phantom Ganon Boss Room": "Forest Temple Boss Gateway"
     },
+    "Forest Temple Boss Door": {
+        "Phantom Ganon Boss Room": "Forest Temple Boss Gateway"
+    },
     "Phantom Ganon Boss Room": {
         "Forest Temple Before Boss": "Boss Forest Temple Gateway",
+        "Forest Temple Boss Door": "Boss Forest Temple Gateway",
         "Sacred Forest Meadow": ""
     },
     "Fire Temple Before Boss": {
         "Volvagia Boss Room": "Fire Temple Boss Gateway"
     },
+    "Fire Temple Boss Door": {
+        "Volvagia Boss Room": "Fire Temple Boss Gateway"
+    },
     "Volvagia Boss Room": {
         "Fire Temple Before Boss": "Boss Fire Temple Gateway",
+        "Fire Temple Boss Door": "Boss Fire Temple Gateway",
         "DMC Central Local": ""
     },
     "Water Temple Before Boss": {
         "Morpha Boss Room": "Water Temple Boss Gateway"
     },
+    "Water Temple Boss Door": {
+        "Morpha Boss Room": "Water Temple Boss Gateway"
+    },
     "Morpha Boss Room": {
         "Water Temple Before Boss": "Boss Water Temple Gateway",
+        "Water Temple Boss Door": "Boss Water Temple Gateway",
         "Lake Hylia": ""
     },
     "Shadow Temple Before Boss": {
         "Bongo Bongo Boss Room": "Shadow Temple Boss Gateway"
     },
+    "Shadow Temple Boss Door": {
+        "Bongo Bongo Boss Room": "Shadow Temple Boss Gateway"
+    },
     "Bongo Bongo Boss Room": {
         "Shadow Temple Before Boss": "Boss Shadow Temple Gateway",
+        "Shadow Temple Boss Door": "Boss Shadow Temple Gateway",
         "Graveyard Warp Pad Region": ""
     },
     "Spirit Temple Before Boss": {
         "Twinrova Boss Room": "Spirit Temple Boss Gateway"
     },
+    "Spirit Temple Boss Door": {
+        "Twinrova Boss Room": "Spirit Temple Boss Gateway"
+    },
     "Twinrova Boss Room": {
         "Spirit Temple Before Boss": "Boss Spirit Temple Gateway",
+        "Spirit Temple Boss Door": "Boss Spirit Temple Gateway",
         "Desert Colossus": ""
     },
     "Ganons Castle Main": {

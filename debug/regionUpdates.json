@@ -2726,34 +2726,34 @@
             "Jabu Jabus Belly Boss Door": false
         },
         "Forest Temple Boss Door": {
-            "Phantom Ganon Boss Room": false
+            "Forest Temple Boss Gateway:In": true
         },
         "Phantom Ganon Boss Room": {
-            "Forest Temple Boss Door": false
+            "Boss Forest Temple Gateway:In": true
         },
         "Fire Temple Boss Door": {
-            "Volvagia Boss Room": false
+            "Fire Temple Boss Gateway:In": true
         },
         "Volvagia Boss Room": {
-            "Fire Temple Boss Door": false
+            "Boss Fire Temple Gateway:In": true
         },
         "Water Temple Boss Door": {
-            "Morpha Boss Room": false
+            "Water Temple Boss Gateway:In": true
         },
         "Morpha Boss Room": {
-            "Water Temple Boss Door": false
+            "Boss Water Temple Gateway:In": true
         },
         "Shadow Temple Boss Door": {
-            "Bongo Bongo Boss Room": false
+            "Shadow Temple Boss Gateway:In": true
         },
         "Bongo Bongo Boss Room": {
-            "Shadow Temple Boss Door": false
+            "Boss Shadow Temple Gateway:In": true
         },
         "Spirit Temple Boss Door": {
-            "Twinrova Boss Room": false
+            "Spirit Temple Boss Gateway:In": true
         },
         "Twinrova Boss Room": {
-            "Spirit Temple Boss Door": false
+            "Boss Spirit Temple Gateway:In": true
         },
         "Ganons Castle Tower": {
             "Ganons Castle Tower Below Boss": false

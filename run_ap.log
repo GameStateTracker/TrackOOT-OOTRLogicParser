@@ -11,6 +11,26 @@ exit: Desert Colossus
  [ 'True' ] 
 ---
 --- --- ---
+subRegions: Forest Temple Boss Door: Forest Temple Boss Gateway:In is new
+subRegions: Phantom Ganon Boss Room: Boss Forest Temple Gateway:In is new
+subRegions: Fire Temple Boss Door: Fire Temple Boss Gateway:In is new
+subRegions: Volvagia Boss Room: Boss Fire Temple Gateway:In is new
+subRegions: Water Temple Boss Door: Water Temple Boss Gateway:In is new
+subRegions: Morpha Boss Room: Boss Water Temple Gateway:In is new
+subRegions: Shadow Temple Boss Door: Shadow Temple Boss Gateway:In is new
+subRegions: Bongo Bongo Boss Room: Boss Shadow Temple Gateway:In is new
+subRegions: Spirit Temple Boss Door: Spirit Temple Boss Gateway:In is new
+subRegions: Twinrova Boss Room: Boss Spirit Temple Gateway:In is new
+subRegions: Forest Temple Boss Door: Phantom Ganon Boss Room doesn't exist anymore
+subRegions: Phantom Ganon Boss Room: Forest Temple Boss Door doesn't exist anymore
+subRegions: Fire Temple Boss Door: Volvagia Boss Room doesn't exist anymore
+subRegions: Volvagia Boss Room: Fire Temple Boss Door doesn't exist anymore
+subRegions: Water Temple Boss Door: Morpha Boss Room doesn't exist anymore
+subRegions: Morpha Boss Room: Water Temple Boss Door doesn't exist anymore
+subRegions: Shadow Temple Boss Door: Bongo Bongo Boss Room doesn't exist anymore
+subRegions: Bongo Bongo Boss Room: Shadow Temple Boss Door doesn't exist anymore
+subRegions: Spirit Temple Boss Door: Twinrova Boss Room doesn't exist anymore
+subRegions: Twinrova Boss Room: Spirit Temple Boss Door doesn't exist anymore
 
 -------------------------------------------
 generate logic output
